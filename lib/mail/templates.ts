@@ -17,7 +17,7 @@ type InvoiceEmailInput = {
   invoiceUrl: string;
 };
 
-const emailFontStack = "Stolzl, system-ui, -apple-system, Segoe UI, Arial, sans-serif";
+const emailFontStack = "Manrope, system-ui, -apple-system, Segoe UI, Arial, sans-serif";
 
 const emailColors = {
   pageBg: "#fbf8f1",

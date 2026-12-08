@@ -1,29 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap");
 /* ==========================================================================
    GETH Connected — Auth stack mockups (login / forgot-password / reset-password)
    Shared styles: brand tokens, iPhone device frame, form system, demo toggles.
    ========================================================================== */
-
-@font-face {
-  font-family: "Stolzl";
-  src: url("https://db.onlinewebfonts.com/t/077c9183b68c2c45896c708a423a4d24.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Stolzl";
-  src: url("https://db.onlinewebfonts.com/t/7d1b300e1f0330436dce60fdeb9951da.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Stolzl";
-  src: url("https://db.onlinewebfonts.com/t/2ded957b765db1b98c68d7109385ff67.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
 
 :root {
   --gold: #b7a057;
@@ -55,7 +34,7 @@
   --collegiality-tint: rgba(106, 85, 120, 0.12);
 
   --page-bg: #f2f2f2;
-  --font-brand: "Stolzl", "General Sans", Inter, sans-serif;
+  --font-brand: "Manrope", Inter, sans-serif;
 }
 
 * { box-sizing: border-box; }

@@ -1,5 +1,5 @@
 :root {
-  --font-stolzl: "Stolzl", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-stolzl: var(--font-manrope), "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-ui: var(--font-stolzl);
   --font-display: var(--font-stolzl);
   --font-brand: var(--font-stolzl);
@@ -35,7 +35,7 @@
 
   /* ---- UI revamp additions (additive only — nothing above this line renamed/removed) ---- */
 
-  /* Typographic hierarchy — one brand font (Stolzl), hierarchy via size/weight/tracking. */
+  /* Typographic hierarchy — one brand font (Manrope), hierarchy via size/weight/tracking. */
   --font-weight-book: 400;
   --font-weight-medium: 500;
   --font-weight-bold: 700;

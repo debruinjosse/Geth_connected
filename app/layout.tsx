@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
+import { Manrope } from "next/font/google";
 import { BRAND_NAME } from "@/lib/brand";
-import "./fonts/stolzl.css";
 import "./globals.css";
 import "./globals-mobile-polish.css";
 import "./globals-dashboard-enterprise.css";
 import "./globals-dutch-text-wrap.css";
 import "./globals-hero-enterprise.css";
+
+const manrope = Manrope({
+  subsets: ["latin", "latin-ext"],
+  weight: ["300", "400", "500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-manrope"
+});
 
 export const metadata: Metadata = {
   title: BRAND_NAME,
@@ -18,7 +25,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="nl" translate="no" className="notranslate">
+    <html lang="nl" translate="no" className={`notranslate ${manrope.variable}`}>
       <body>{children}</body>
     </html>
   );
